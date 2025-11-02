@@ -1,0 +1,384 @@
+{
+  "developers": [
+    {
+      "founded": "1998-12-01",
+      "founder": "Sam Houser",
+      "id": "1",
+      "location": "New York, US",
+      "logo": "https://logospng.org/download/rockstar-games/rockstar-games-512.png",
+      "name": "Rockstar Games"
+    },
+    {
+      "id": "2",
+      "name": "Ubisoft",
+      "founded": "1986-03-01",
+      "founder": "Christian Guillemot",
+      "location": "Montreuil, France",
+      "logo": "https://logodownload.org/wp-content/uploads/2017/11/ubisoft-logo.png",
+      "popular_games": [
+        "Assassin's Creed",
+        "Tom Clancy's Rainbow Six Siege"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Nintendo",
+      "founded": "1889-09-23",
+      "founder": "Fusajiro Yamauchi",
+      "location": "Kyoto, Japan",
+      "logo": "https://logospng.org/download/nintendo/nintendo-512.png",
+      "popular_games": [
+        "Super Mario Bros.",
+        "The Legend of Zelda: Breath of the Wild"
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Blizzard Entertainment",
+      "founded": "1991-02-08",
+      "founder": "Allen Adham",
+      "location": "California, US",
+      "logo": "https://logodownload.org/wp-content/uploads/2018/02/blizzard-logo.png",
+      "popular_games": [
+        "World of Warcraft",
+        "Overwatch"
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Square Enix",
+      "founded": "1975-09-22",
+      "founder": "Masafumi Miyamoto",
+      "location": "Tokyo, Japan",
+      "logo": "https://thumbnails.pcgamingwiki.com/a/af/Square_Enix_logo.svg/1520px-Square_Enix_logo.svg.png",
+      "popular_games": [
+        "Final Fantasy series",
+        "Kingdom Hearts series"
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Bethesda Game Studios",
+      "founded": "1986-06-28",
+      "founder": "Christopher Weaver",
+      "location": "Maryland, US",
+      "logo": "https://thumbnails.pcgamingwiki.com/2/22/Bethesda_Game_Studios_logo.svg/1280px-Bethesda_Game_Studios_logo.svg.png",
+      "popular_games": [
+        "The Elder Scrolls V: Skyrim",
+        "Fallout 4"
+      ]
+    },
+    {
+      "id": "7",
+      "name": "Capcom",
+      "founded": "1979-05-30",
+      "founder": "Kenzo Tsujimoto",
+      "location": "Osaka, Japan",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Capcom_logo.png",
+      "popular_games": [
+        "Street Fighter",
+        "Resident Evil"
+      ]
+    },
+    {
+      "id": "8",
+      "name": "Naughty Dog",
+      "founded": "1984-09-01",
+      "founder": "Andy Gavin",
+      "location": "California, US",
+      "logo": "https://www.videogameschronicle.com/files/2019/03/Naughty-Dog-Logo-1024x198.png",
+      "popular_games": [
+        "Uncharted series",
+        "The Last of Us series"
+      ]
+    },
+    {
+      "id": "9",
+      "name": "Square",
+      "founded": "1986-09-01",
+      "founder": "Masashi Miyamoto",
+      "location": "Tokyo, Japan",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Square_Logo_Black_-_2022.png",
+      "popular_games": [
+        "Final Fantasy series",
+        "Dragon Quest series"
+      ]
+    },
+    {
+      "id": "10",
+      "name": "Konami",
+      "founded": "1969-03-21",
+      "founder": "Kagemasa Kōzuki",
+      "location": "Tokyo, Japan",
+      "logo": "https://logodownload.org/wp-content/uploads/2017/08/konami-logo-0.png",
+      "popular_games": [
+        "Metal Gear series",
+        "Silent Hill series"
+      ]
+    },
+    {
+      "id": "11",
+      "name": "Sega",
+      "founded": "1960-06-03",
+      "founder": "Martin Bromley",
+      "location": "Tokyo, Japan",
+      "logo": "https://logos-download.com/wp-content/uploads/2019/11/Sega_Logo_1.png",
+      "popular_games": [
+        "Sonic the Hedgehog series",
+        "Yakuza series"
+      ]
+    },
+    {
+      "id": "12",
+      "name": "SquareSoft",
+      "founded": "1986-09-01",
+      "founder": "Masafumi Miyamoto",
+      "location": "Tokyo, Japan",
+      "logo": "https://logodix.com/logo/1038777.png",
+      "popular_games": [
+        "Final Fantasy series",
+        "Chrono Trigger"
+      ]
+    },
+    {
+      "id": "13",
+      "name": "Activision",
+      "founded": "1979-10-01",
+      "founder": "David Crane",
+      "location": "California, US",
+      "logo": "https://pluspng.com/img-png/logo-activision-png-file-activision-logo-png-4284.png",
+      "popular_games": [
+        "Call of Duty series",
+        "Tony Hawk's Pro Skater series"
+      ]
+    },
+    {
+      "id": "14",
+      "name": "Electronic Arts",
+      "founded": "1982-05-27",
+      "founder": "Trip Hawkins",
+      "location": "California, US",
+      "logo": "https://logos-world.net/wp-content/uploads/2020/08/Electronic-Arts-Logo-2006-present.png",
+      "popular_games": [
+        "FIFA series",
+        "The Sims series"
+      ]
+    },
+    {
+      "id": "15",
+      "name": "2K Games",
+      "founded": "2005-01-25",
+      "founder": "Take-Two Interactive",
+      "location": "California, US",
+      "logo": "https://logo-marque.com/wp-content/uploads/2021/08/2K-Games-Logo.png",
+      "popular_games": [
+        "NBA 2K series",
+        "BioShock series"
+      ]
+    }
+  ],
+  "games": [
+    {
+      "id": 1,
+      "title": "Red Dead Redemption 2",
+      "developerId": 1,
+      "releaseDate": "2018-10-26",
+      "multiplayer": true,
+      "rating": 4.7,
+      "platforms": [
+        "PlayStation",
+        "Xbox"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/2/22/Red_Dead_Redemption_2_Logo.png"
+    },
+    {
+      "id": "2",
+      "title": "Assassin's Creed Odyssey",
+      "developerId": 2,
+      "releaseDate": "2018-10-05",
+      "multiplayer": false,
+      "rating": 4.6,
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/7/76/Assassins_Creed_Odyssey_logo.png"
+    },
+    {
+      "id": "3",
+      "title": "The Legend of Zelda: Breath of the Wild",
+      "developerId": 3,
+      "releaseDate": "2017-03-03",
+      "multiplayer": false,
+      "rating": 4.9,
+      "platforms": [
+        "Nintendo Switch",
+        "Wii U"
+      ],
+      "logo": "https://www.pngplay.com/wp-content/uploads/11/The-Legend-Of-Zelda-Breath-Of-The-Wild-Logo-PNG-Photos.png"
+    },
+    {
+      "id": "4",
+      "title": "Overwatch",
+      "developerId": 4,
+      "releaseDate": "2016-05-24",
+      "multiplayer": true,
+      "rating": 4.4,
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox"
+      ],
+      "logo": "https://logos-world.net/wp-content/uploads/2020/05/Overwatch-Emblem.png"
+    },
+    {
+      "id": "5",
+      "title": "Final Fantasy VII Remake",
+      "developerId": 5,
+      "releaseDate": "2020-04-10",
+      "multiplayer": false,
+      "rating": 4.8,
+      "platforms": [
+        "PlayStation"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Final_Fantasy_VII_Remake_logo.png"
+    },
+    {
+      "id": "6",
+      "title": "The Elder Scrolls V: Skyrim",
+      "developerId": 6,
+      "releaseDate": "2011-11-11",
+      "multiplayer": false,
+      "rating": 4.9,
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/4/45/The_Elder_Scrolls_V_-_Skyrim_logo.png"
+    },
+    {
+      "id": "7",
+      "title": "Street Fighter V",
+      "developerId": 7,
+      "releaseDate": "2016-02-16",
+      "multiplayer": true,
+      "rating": 4.5,
+      "platforms": [
+        "PC",
+        "PlayStation"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/7/71/Street_Fighter_old_logo.png"
+    },
+    {
+      "id": "8",
+      "title": "The Last of Us Part II",
+      "developerId": 8,
+      "releaseDate": "2020-06-19",
+      "multiplayer": false,
+      "rating": 4.9,
+      "platforms": [
+        "PlayStation"
+      ],
+      "logo": "https://vgboxart.com/resources/logo/14137_the-last-of-us-part-ii-prev.png"
+    },
+    {
+      "id": "9",
+      "title": "Final Fantasy XV",
+      "developerId": 9,
+      "releaseDate": "2016-11-29",
+      "multiplayer": false,
+      "rating": 4.7,
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/7/76/Final_Fantasy_XV_worldmark.png"
+    },
+    {
+      "id": "10",
+      "title": "Metal Gear Solid V: The Phantom Pain",
+      "developerId": 10,
+      "releaseDate": "2015-09-01",
+      "multiplayer": false,
+      "rating": 4.6,
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox"
+      ],
+      "logo": "https://cdn2.steamgriddb.com/file/sgdb-cdn/logo/b00c9bc00a66596d27993f029a692d5e.png"
+    },
+    {
+      "id": "11",
+      "title": "Sonic Mania",
+      "developerId": 11,
+      "releaseDate": "2017-08-15",
+      "multiplayer": true,
+      "rating": 4.8,
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox",
+        "Nintendo Switch"
+      ],
+      "logo": "https://cdn2.steamgriddb.com/logo_thumb/155f4603b76e476b3e0dec9a1d5b4c50.png"
+    },
+    {
+      "id": "12",
+      "title": "Final Fantasy VI",
+      "developerId": 12,
+      "releaseDate": "1994-04-02",
+      "multiplayer": false,
+      "rating": 4.9,
+      "platforms": [
+        "Super Nintendo Entertainment System"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Final_Fantasy_VI_wordmark.png"
+    },
+    {
+      "id": "13",
+      "title": "Call of Duty: Warzone",
+      "developerId": 13,
+      "releaseDate": "2020-03-10",
+      "multiplayer": true,
+      "rating": 4.3,
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Call_of_Duty_Warzone_Logo.png"
+    },
+    {
+      "id": "14",
+      "title": "FIFA 21",
+      "developerId": 14,
+      "releaseDate": "2020-10-09",
+      "multiplayer": true,
+      "rating": 4.6,
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox"
+      ],
+      "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGB8e8THK2jYBwplxaDOFUXVrdVYHNQlHuDI6Npeflun-vczdsn0YfcnbS1f2PuIQS3vtiYsHGmCEPYBlNDB2gx2qsHI-siR9yP9039Z6K2oWRtdC3f7OOflTnL55U_rQ6GZ5o0dno3gXM/s2048/FIFA+21.png"
+    },
+    {
+      "id": "15",
+      "title": "Borderlands 3",
+      "developerId": 15,
+      "releaseDate": "2019-09-13",
+      "multiplayer": true,
+      "rating": 4.7,
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox"
+      ],
+      "logo": "https://img1.wikia.nocookie.net/__cb20130520150550/fictionalcrossover/images/3/3d/Borderlands-logo.png"
+    }
+  ]
+}

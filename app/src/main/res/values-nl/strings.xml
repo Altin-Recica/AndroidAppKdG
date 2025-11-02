@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dev_name">Naam:</string>
+    <string name="dev_founded">Oprichtingsdatum:</string>
+    <string name="dev_founder">Oprichter:</string>
+    <string name="dev_location">Locatie:</string>
+    <string name="dev_amount_of_games">Aantal spellen:</string>
+    <string name="confirm">Bevestigen</string>
+    <string name="enter_new_location">Voer nieuwe locatie in</string>
+    <string name="update_location">Locatie bijwerken</string>
+    <string name="dismiss">Sluiten</string>
+    <string name="previous">Vorige</string>
+    <string name="next">Volgende</string>
+    <string name="games">Spellen</string>
+    <string name="location_edit">bewerken</string>
+    <string name="back">Terug</string>
+    <string name="developers">Ontwikkelaars</string>
+    <string name="new_location">Nieuwe locatie</string>
+    <string name="cancel">Annuleren</string>
+    <string name="save">Opslaan</string>
+    <string name="are_you_sure">Weet je het zeker?</string>
+    <string name="delete_confirmation">Als je op bevestigen drukt, wordt het spel permanent verwijderd uit de database!</string>
+    <string name="edit_title">Voer nieuwe titel in</string>
+    <string name="game_logo">Spellogo</string>
+    <string name="delete_game">Spel verwijderen</string>
+    <string name="enter_new_title">Voer nieuwe titel in</string>
+    <string name="settings">Instellingen</string>
+    <string name="language">Taal</string>
+    <string name="english">Engels</string>
+    <string name="dutch">Nederlands</string>
+    <string name="appearance">Weergave</string>
+    <string name="light_mode">Lichte modus</string>
+    <string name="dark_mode">Donkere modus</string>
+    <string name="addGame">Spel toevoegen</string>
+    <string name="releaseDate">Releasedatum (JJJJ-mm-dd)</string>
+    <string name="multiplayer">Meerdere spelers?</string>
+    <string name="rating">Beoordeling (0.0 tot 5.0)</string>
+    <string name="platfroms">Platformen (gescheiden door \';\')</string>
+    <string name="title">Titel</string>
+</resources>
